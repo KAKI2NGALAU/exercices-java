@@ -126,18 +126,20 @@ static int lireInt (Scanner sc, String message) { // Méthode pour les entrées 
 		System.out.println("La note maximale est de : " + noteMax(tabNotes));
 		System.out.println("La note minimale est de : " + noteMin(tabNotes));
 
-		sc.close();
 		do { // Boucle sécondaire pour recommencer ou non le programme
 			reponse = ' ';
 			System.out.println("Voulez-vous ressayer ? O/N : ");
 			String ligne = sc.nextLine().trim().toUpperCase(); // Empêche le crash si l'utilisateur tape Enter, toUpper ramène le caractère en majuscule
-			if (!ligne.isEmpty()) reponse = ligne.charAt(0); break;
+			if (!ligne.isEmpty()) reponse = ligne.charAt(0); 
 			
-		}while (reponse != 'O' || reponse != 'N' ); // Tant que réponse différent de O ou N
+			
+		}while (reponse != 'O' && reponse != 'N' ); // Tant que réponse différent de O ou N
 		
 	  } while  (reponse == 'O'); // Tant que la réponse est O
 		
 	   System.out.println("Au revoir...");
+	  sc.close();
+	   
 	}
 
 }
