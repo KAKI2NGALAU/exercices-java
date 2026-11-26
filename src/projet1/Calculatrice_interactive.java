@@ -15,7 +15,7 @@ public class Calculatrice_interactive {
 		// Déclarations des variables
 		Scanner sc = new Scanner(System.in);
 		
-		double a, b; int choix = 0; double r = 0; 
+		double a, b; int choix = 0;  
 		
 		
 		do {
@@ -44,13 +44,13 @@ public class Calculatrice_interactive {
 				
 				case 1 : 
 					
-					System.out.print("Le résultat est : " + (r=a+b) + "\n");
+					System.out.print("Le résultat est : " + (a+b) + "\n");
 					break;				
 				case 2 :
-					System.out.println("Le résultat est : " + (r=a-b) + "\n");
+					System.out.println("Le résultat est : " + (a-b) + "\n");
 					break;
 				case 3 : 
-					System.out.println("Le résultat est : " + (r=a*b) + "\n");
+					System.out.println("Le résultat est : " + (a*b) + "\n");
 					break;
 				case 4 :
 					
@@ -60,7 +60,7 @@ public class Calculatrice_interactive {
 						b = liredouble(sc,"le deuxième nombre doit être différent de zéro, recommencer !!! Deuxième nombre : ");
 						
 					}
-					System.out.println("Le résultat est : " + (r=a/b) + "\n");
+					System.out.println("Le résultat est : " + (a/b) + "\n");
 					
 					break;
 				
