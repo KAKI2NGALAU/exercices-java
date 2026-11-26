@@ -24,6 +24,17 @@ Cette section marque mon passage à la POO.
 · Classes conteneurs
 · Pratique (Ville.java, Poo_Pratique1.java)
 
+POO1 classes abstraite et interfaces (src/poo1_abstrait_class_animal
+
+Il illustre les concepts de la programmation orientée objet (POO) en Java, notamment :
+
+- Les classes abstraites (Animal, Canin, Felin)
+- Les interfaces (ChatBotte, Scar, Tintin)
+- L'héritage et le polymorphisme
+- L'implémentation multiple (héritage d'une classe + interfaces)
+
+Le thème est une hiérarchie d'animaux (lion, chien, chat, loup) avec des comportements spécifiques.
+
 ---
 
 Note : Ce dépôt est mis à jour au fur et à mesure de mon apprentissage.
